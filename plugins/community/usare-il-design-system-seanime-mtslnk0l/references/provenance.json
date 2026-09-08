@@ -1,0 +1,19 @@
+{
+  "candidateId": "70a14b6d-309b-41a4-a1e2-f6386e0c27e5",
+  "projectId": "brand-seanime-eb1560",
+  "runId": "4cd3e0e3-6d64-485e-8547-c5e7aed98429",
+  "conversationId": "1e6296c6-b7ff-4a71-b018-9cf8408e0443",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1788867717935
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2754,
+      "copied": true
+    }
+  ]
+}

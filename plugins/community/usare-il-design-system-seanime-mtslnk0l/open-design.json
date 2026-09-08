@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "usare-il-design-system-seanime-mtslnk0l",
+  "title": "Usare il design system Seanime",
+  "version": "0.1.0",
+  "description": "--- name: \"seanime-design-system\" description: \"Applicare il design system Seanime (dark-first, Geist, accento #9f92ff) a nuovi artifact HTML\" ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
